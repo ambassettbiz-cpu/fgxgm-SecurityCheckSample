@@ -1,4 +1,4 @@
-FROM node:26.15.1-trixie-slim
+FROM node:26.15.1-alpine3.25
 
 RUN npm install -g npm@9.1.3
 
